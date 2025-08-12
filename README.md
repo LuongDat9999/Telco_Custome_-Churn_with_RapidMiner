@@ -22,7 +22,7 @@ The project was developed as part of a **Big Data** course at HUFLIT University.
 
 ## 🏗 System Architecture
 ![System Architecture](img/hệ%20thống%20dự%20đoán%20bằng%20Rapid%20Miner%20kết%20hợp%20SQL.png)
-![Prediction TaskTracker](img/Prediction%20TaskTracker.png.png)
+![Prediction TaskTracker](img/Prediction%20TaskTracker.png)
 ![Streamlit JobTracker](img/Streamlit%20JobTracker.png)
 
 **Components:**
