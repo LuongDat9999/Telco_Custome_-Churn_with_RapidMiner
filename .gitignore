@@ -94,13 +94,6 @@ output/
 results/
 plots/
 figures/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-*.pdf
-
 # Cache directories
 .cache/
 .pytest_cache/
