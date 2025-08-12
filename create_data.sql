@@ -1,0 +1,51 @@
+CREATE TABLE [dbo].[Churn_Data] (
+    [ID]               INT          IDENTITY (1, 1) NOT NULL,
+    [gender]           VARCHAR (50) NULL,
+    [SeniorCitizen]    INT          NULL,
+    [Partner]          VARCHAR (50) NULL,
+    [Dependents]       VARCHAR (50) NULL,
+    [tenure]           INT          NULL,
+    [PhoneService]     VARCHAR (50) NULL,
+    [MultipleLines]    VARCHAR (50) NULL,
+    [InternetService]  VARCHAR (50) NULL,
+    [OnlineSecurity]   VARCHAR (50) NULL,
+    [OnlineBackup]     VARCHAR (50) NULL,
+    [DeviceProtection] VARCHAR (50) NULL,
+    [TechSupport]      VARCHAR (50) NULL,
+    [StreamingTV]      VARCHAR (50) NULL,
+    [StreamingMovies]  VARCHAR (50) NULL,
+    [Contract]         VARCHAR (50) NULL,
+    [PaperlessBilling] VARCHAR (50) NULL,
+    [PaymentMethod]    VARCHAR (50) NULL,
+    [MonthlyCharges]   MONEY        NULL,
+    [TotalCharges]     MONEY        NULL,
+    [Churn]            VARCHAR (50) NULL,
+    PRIMARY KEY CLUSTERED ([ID] ASC)
+);
+
+
+CREATE TABLE [dbo].[Result_Data] (
+    [customerID]       INT          NOT NULL,
+    [gender]           VARCHAR (50) NULL,
+    [SeniorCitizen]    INT          NULL,
+    [Partner]          VARCHAR (50) NULL,
+    [Dependents]       VARCHAR (50) NULL,
+    [tenure]           INT          NULL,
+    [PhoneService]     VARCHAR (50) NULL,
+    [MultipleLines]    VARCHAR (50) NULL,
+    [InternetService]  VARCHAR (50) NULL,
+    [OnlineSecurity]   VARCHAR (50) NULL,
+    [OnlineBackup]     VARCHAR (50) NULL,
+    [DeviceProtection] VARCHAR (50) NULL,
+    [TechSupport]      VARCHAR (50) NULL,
+    [StreamingTV]      VARCHAR (50) NULL,
+    [StreamingMovies]  VARCHAR (50) NULL,
+    [Contract]         VARCHAR (50) NULL,
+    [PaperlessBilling] VARCHAR (50) NULL,
+    [PaymentMethod]    VARCHAR (50) NULL,
+    [MonthlyCharges]   MONEY        NULL,
+    [TotalCharges]     MONEY        NULL,
+    [Churn]            VARCHAR (50) NULL,
+    PRIMARY KEY CLUSTERED ([customerID] ASC)
+);
+
